@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O que é Back-End?</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(90deg, #b6b6b6, #ffffff);
+      color: #222;
+    }
+
+    header {
+      background: #8b0000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .img-center {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    ol li {
+      margin: 15px 0;
+      font-size: 1.1rem;
+    }
+
+    a {
+      color: #8b0000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    form input, select {
+      padding: 10px;
+      width: 100%;
+      max-width: 300px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #aaa;
+    }
+
+    form input[type="submit"] {
+      background: #8b0000;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #8b0000;
+      color: white;
+      margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8rem;
+      }
+      section {
+        padding: 10px;
+      }
+      img {
+        max-width: 100%;
+      }
+    }
+    /* Estilos adicionais para melhorar a apresentação do conteúdo adaptado */
+    .card h2, .card h3 {
+      color: #8b0000;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>O Que é Back-End?</h1>
+  </header>
+
+  <section>
+    <div class="card">
+      <p>O <strong>Back-end</strong> é a camada principal de um sistema, responsável por toda a lógica que faz um software funcionar de verdade. É ele quem dá inteligência à aplicação, processando dados, executando tarefas e garantindo que tudo aconteça de forma eficiente e segura.</p>
+      <p>Enquanto o Front-end cuida do que o usuário vê, o Back-end trabalha nos bastidores: gerencia o banco de dados, valida informações, controla acessos, integra serviços externos e garante que cada ação executada na interface gere o resultado correto.</p>
+      <p>Sem o Back-end, um site ou aplicativo seria apenas uma página estática. É essa camada que transforma interações em funcionalidades reais, tornando possível desde criar uma conta até realizar pagamentos, enviar mensagens ou acessar conteúdos personalizados. Em resumo, o Back-end é o coração tecnológico que mantém todo o sistema funcionando com precisão.</p>
+    </div>
+
+    <div class="img-center">
+      <img src="https://solutis.com.br/wp-content/uploads/2020/12/dev-carreira.jpg"/>
+      </div>
+
+    <div class="card">
+      <h2>Origem do Back-End</h2>
+      <p>A origem do <strong>back-end</strong> está ligada aos primeiros passos da computação. Nas décadas de 1940 a 1960, os computadores não tinham interface gráfica; toda interação era feita por cartões perfurados ou comandos diretos no terminal. Nessa época, tudo funcionava essencialmente como back-end, pois o usuário não via nada além do resultado final do processamento.</p>
+      <p>Com o avanço das redes de computadores entre os anos 70 e 80, surgiu a necessidade de programas que recebessem dados, processassem informações, armazenassem resultados e respondessem aos usuários ou a outras máquinas. É nesse cenário que nasce o modelo <strong>cliente-servidor</strong>, que forma a base do back-end moderno.</p>
+      
+      <div class="img-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlgEGFfTOCZnxvQsMVhieN9qDKF61j-6hRGg&usqp=CAU" alt="Foto do computador ENIAC"/>
+        <figcaption> Foto do computador<a href="https://pt.wikipedia.org/wiki/ENIAC"> ENIAC (Electronic Numerical Integrator and Computer)</a></figcaption>
+      </div>
+      
+      <div class="img-center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzROs3Hme5vyuzMCtin1-OMWzJeltNOLh3uAHEinjFyQqT3ExJE6VQp70&s=10" alt="Foto de um servidor VPS"/>
+        <figcaption> Foto do servidor <a href="https://pt.wikipedia.org/wiki/Servidor_virtual_privado">VPS (Servidor Privado Virtual)</a></figcaption>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Principais Linguagens do Back-End</h2>
+      <ol>
+        <li><a href="https://pt.wikipedia.org/wiki/Python">Python:</a> Amplamente usada em machine learning, data analysis e desenvolvimento web <strong>(via Django/Flask)</strong>, valorizando a sintaxe clara e a produtividade.</li>
+        <li><a href="https://pt.wikipedia.org/wiki/JavaScript">JavaScript:</a> Essencial para o frontend <strong>(navegadores)</strong> e poderosa no backend <strong>(Node.js)</strong>, tornando-se a única linguagem que domina o desenvolvimento full-stack.</li>
+        <li><a href="https://pt.wikipedia.org/wiki/PHP">PHP:</a> Notável por sua forte integração com bancos de dados e por ser o motor por trás de grandes sistemas de gerenciamento de conteúdo, como o WordPress.</li>
+        <li><a href="https://pt.wikipedia.org/wiki/Ruby_(linguagem_de_programa%C3%A7%C3%A3o)">Ruby:</a> Conhecida por sua sintaxe expressiva e natural <strong>(quase como o inglês)</strong>, sendo o motor do popular framework Ruby on Rails.</li>
+        <li><a href="https://pt.wikipedia.org/wiki/Go_(linguagem_de_programa%C3%A7%C3%A3o)">Go (Golang):</a> Focada em ser simples, rápida e eficiente, ideal para sistemas de alto desempenho e infraestrutura de rede.</li>
+        <li><a href="https://pt.wikipedia.org/wiki/C_Sharp"> C# (C sharp):</a> Utilizada em aplicações empresariais, desenvolvimento de jogos <strong>(Unity)</strong> e uma variedade de serviços web e aplicações desktop.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>O que mais compõe o Back-End?</h2>
+      <p>Como já foi citado anteriormente, o Back-end além de utilizar as linguagens de programação ele também utiliza alguns tipos de:</p>
+      <ol>
+        <li><a href="https://pt.wikipedia.org/wiki/Banco_de_dados"> Bancos de dados</a> como exemplo: MySQL, PostgreSQL, MongoDB</li>
+        <li><a href="https://pt.wikipedia.org/wiki/Servidor_Web"> Servidores</a> como exemplo: Nginx, Apache</li>
+        <li><a href="https://pt.wikipedia.org/wiki/Arquitetura_de_computadores"> Arquiteturas</a> como exemplo: MVC, Microsserviços</li>
+        <li><a href="https://pt.wikipedia.org/wiki/Sistema_de_controle_de_vers%C3%B5es"> Controle de versão</a> como exemplo: GIT</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>Criadores desse site:</h3>
+      <ol>
+        <li>Luiz Pierry De Freitas Silva</li>
+        <li>Gustavo Ryan Teixeira Rodridues</li>
+        <li>Emyllene Silva Santos</li>
+        <li>Inaiara Santos França</li>
+        <li>Gabriel De Paula Lima</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>Nos envie sugestões</h3>
+      <form action="demo_form.asp" method="post">
+        <label for="sugestao">Sugestão:</label>
+        <input type="text" id="sugestao" name="Sugestão" placeholder="Digite sua sugestão"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Seu email"><br><br>
+        <input type="submit" value="Enviar">
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Avalie o site</h3>
+      <select>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>  
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+      </select>
+    </div>
+    
+    <p><a href="#top">Voltar para o início</a></p>
+
+  </section>
+
+  <footer>
+    © 2025 — Site sobre Back-End
+  </footer>
+</body>
+</html>
